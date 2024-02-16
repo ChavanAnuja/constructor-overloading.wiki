@@ -1,9 +1,12 @@
 # What is Constructor OverLoading?
 
-A Class having the same method names but having different no of parameters or type of parameters.
-A Constructor is called depending upon the number and type of parameter/argument passed to it.
-Multiple constructors for a class, each with a different number or type of parameters.
+* A Class having the same method names but having different no of parameters or type of parameters.
+* A Constructor is called depending upon the number and type of parameter/argument passed to it.
+* Multiple constructors for a class, each with a different number or type of parameters.
 
+
+Why we use Constructor Overloading?
+* Construction overloading provides the initiation of the object of a specific class.
 
 Advantages:
 1.Code Reusability
