@@ -1,4 +1,4 @@
-# What is Constructor OverLoading?
+What is Constructor OverLoading?
 
 * A Class having the same method names but having different no of parameters or type of parameters.
 * A Constructor is called depending upon the number and type of parameter/argument passed to it.
