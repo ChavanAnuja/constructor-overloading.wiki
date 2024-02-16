@@ -40,3 +40,6 @@ public class Shape {
 	rectangle.draw();
 }
 }
+Output:
+      Shape has Width:5 and height:5
+      Shape has Width:8 and height:4
